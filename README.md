@@ -9,7 +9,7 @@ This repository showcases my practical knowledge and skills in SQL, PL/SQL, data
 ##  PORTFOLIO NAVIGATION
 
 ### 1. Database Design
-- [Customers Table](scripts/customers.sql)
+- [CUSTOMERS ](customers%20scripts%20code.sql)
 - [Accounts Table](scripts/accounts.sql)
 - [Account Type Table](scripts/account_type.sql)
 - [Employees Table](scripts/employees.sql)
